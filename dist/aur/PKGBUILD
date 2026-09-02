@@ -1,13 +1,13 @@
 # Maintainer: pyxyll <pyxyllv@gmail.com>
 pkgname=cosmic-toys
-pkgver=0.3.0
+pkgver=0.3.1
 pkgrel=1
 pkgdesc="PowerToys-style toolbox for the COSMIC desktop (daemon + GUI + panel applet)"
 arch=('x86_64')
 url="https://github.com/Pyxyll/cosmic-toys"
 license=('MIT')
 depends=(
-    'grim'
+    'grim>=1.5.0'
     'wl-clipboard'
     'libnotify'
     'libxkbcommon'

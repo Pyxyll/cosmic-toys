@@ -64,11 +64,19 @@
 
   <content_rating type="oars-1.1" />
 
-  <screenshots>
-    <!-- TODO: capture screenshots of each tool when v0.3.0 ships. -->
-  </screenshots>
-
   <releases>
+    <release version="0.3.1" date="2026-09-02">
+      <description>
+        <p>Final release. Screen capture failures are now reported as desktop notifications instead of failing silently when launched from the panel: a missing grim, and a grim older than 1.5.0, which cannot capture on COSMIC because cosmic-comp only implements ext-image-copy-capture-v1.</p>
+      </description>
+      <url>https://github.com/Pyxyll/cosmic-toys/releases/tag/v0.3.1</url>
+    </release>
+    <release version="0.3.0" date="2026-06-06">
+      <description>
+        <p>Rebranded from cosmic-color-picker to cosmic-toys, a multi-tool toolbox. Adds Find Mouse, Screen Ruler, and an alpha OCR (Live Text) tool alongside the Color Picker, plus a configurable panel applet with a launcher button per tool.</p>
+      </description>
+      <url>https://github.com/Pyxyll/cosmic-toys/releases/tag/v0.3.0</url>
+    </release>
     <release version="0.2.1" date="2026-05-10">
       <description>
         <p>Distribution release: prebuilt .deb / .rpm / AUR / static-tarball via GitHub Actions on tag push. No functional changes from 0.2.0.</p>

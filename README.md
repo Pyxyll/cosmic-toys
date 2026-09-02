@@ -1,5 +1,10 @@
 # cosmic-toys
 
+> **Status: not actively maintained.** I've moved my desktop off COSMIC, so I'm no
+> longer using or updating cosmic-toys. **v0.3.1 is the final release from me.** It
+> works as documented and I don't know of anything broken in it. If you'd like to
+> take the project over, open an issue and it's yours.
+
 A PowerToys-style toolbox for the COSMIC desktop. One app, one settings page, one set of hotkeys — and a shared daemon underneath so each tool's hotkey works whether the GUI is open or not.
 
 The project started as a one-tool fix: `hyprpicker` doesn't run on COSMIC (`cosmic-comp` doesn't expose `zwlr_screencopy_v1`) and `xdg-desktop-portal-cosmic`'s `PickColor` is a `// XXX implement` stub. Color picker came first; the toolbox grew around it.
@@ -77,7 +82,7 @@ Grab the `cosmic-toys-*-x86_64-linux.tar.gz` from the [latest release](https://g
 
 ### Build from source
 
-Requires `rust >= 1.95`, `just`, plus runtime tools: `grim`, `wl-clipboard`, `libnotify`.
+Requires `rust >= 1.95`, `just`, plus runtime tools: `grim` (**version 1.5.0 or newer** — COSMIC only implements `ext-image-copy-capture-v1`, which grim supports from 1.5.0; older grim fails with "compositor doesn't support wlr-screencopy-unstable-v1"), `wl-clipboard`, `libnotify`.
 
 ```sh
 git clone https://github.com/Pyxyll/cosmic-toys.git
