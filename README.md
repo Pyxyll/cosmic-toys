@@ -4,6 +4,7 @@
 > longer using or updating cosmic-toys. **v0.3.1 is the final release from me.** It
 > works as documented and I don't know of anything broken in it. If you'd like to
 > take the project over, open an issue and it's yours.
+> Check out [THIS](https://github.com/FredSilveyra/cosmic-ext-applet-colorpicker) as a partial replacement
 
 A PowerToys-style toolbox for the COSMIC desktop. One app, one settings page, one set of hotkeys — and a shared daemon underneath so each tool's hotkey works whether the GUI is open or not.
 
